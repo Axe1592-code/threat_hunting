@@ -75,7 +75,7 @@ print(top_events.to_string(index=False))
 sns.set_theme(style="whitegrid")
 plt.figure(figsize=(12, 7))
 
-# Построение графика, где каждый тип события - отдельный цвет
+# Построение графика
 ax = sns.barplot(
     data=top_events, 
     x='Count', 
